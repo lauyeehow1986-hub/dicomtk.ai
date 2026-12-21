@@ -10,3 +10,5 @@
 ^dev$
 ^\.worktrees$
 ^data-raw$
+^pkgdown$
+^cran-comments\.md$
