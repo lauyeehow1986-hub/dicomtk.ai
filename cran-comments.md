@@ -1,10 +1,10 @@
-## New Submission (Wave 2 — Submit After `dicomtk` >= 0.4.0 Is Published on CRAN)
+## New Submission (Wave 2 — Submit After `dicomtk` >= 0.7.0 Is Published on CRAN)
 
 This is a new submission of `dicomtk.ai` `0.2.0`, the companion AI agent, MCP
 tooling, and clinical NLP satellite package for `dicomtk`.
 
-* Note on dependency: `dicomtk.ai` requires `dicomtk (>= 0.4.0)`. Please publish
-  `dicomtk` `0.6.0` (Wave 1) on CRAN before processing this submission.
+* Note on dependency: `dicomtk.ai` requires `dicomtk (>= 0.7.0)`. Please publish
+  `dicomtk` `0.7.0` (Wave 1) on CRAN before processing this submission.
 
 ## R CMD check results
 

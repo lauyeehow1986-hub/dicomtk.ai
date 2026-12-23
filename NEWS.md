@@ -1,5 +1,6 @@
 # dicomtk.ai 0.2.0
 
+* Requires `dicomtk` >= 0.7.0, whose PS3.15 profile covers every attribute of Table E.1-1, so de-identification removes or replaces more attributes than with earlier versions.
 * **IBSI Phase-1 Radiomics (`R/radiomics-ibsi.R`)**: Added `ibsi_digital_phantom()` and `ai_extract_radiomics()` computing morphology, first-order intensity, 3D GLCM, 3D GLRLM, and 3D GLSZM features.
 * **Train/Test-Safe ComBat Harmonisation (`R/combat.R`)**: Added `combat_fit()`, `combat_apply()`, and `ai_combat_harmonize()` for Empirical Bayes scanner batch harmonisation without test-set leakage.
 * **MONAI MAISI Synthetic Data (`R/maisi-synthetic.R`)**: Added `ai_generate_maisi()` for 3D synthetic CT DICOM series + multi-organ label masks with `DERIVED\\SECONDARY\\SYNTHETIC` provenance tagging.

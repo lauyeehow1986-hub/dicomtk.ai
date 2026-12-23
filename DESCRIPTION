@@ -22,7 +22,7 @@ BugReports: https://github.com/lauyeehow1986-hub/dicomtk.ai/issues
 Depends:
     R (>= 4.1.0)
 Imports:
-    dicomtk (>= 0.4.0),
+    dicomtk (>= 0.7.0),
     ellmer (>= 0.4.0),
     mcptools (>= 0.2.0),
     duckdb (>= 1.0.0),
